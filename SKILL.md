@@ -1,6 +1,6 @@
 ---
 name: xxd-panel-306
-description: "Create XXD Panel 306 raster artwork: a faithful photograph paired with one small cut-paper folk silhouette, flat blocks, a little overlap and a very large quiet field. Accepts one image or a directory batch and supports top-bottom, left-right, design-only and four-device wallpaper outputs; multiple ratios or exact sizes; prompt-generated, user-exact or text-free typography. Use whenever the user invokes xxd-panel-306 or asks for this 民艺剪影 style."
+description: "XXD Panel 306｜Folk Silhouette: keeps the photo and leaves one very small folk symbol on a vast empty page — a paper-cut silhouette of the subject in large flat colours, a few internal cut lines and simple layered shapes, slightly naive and asymmetric, with cut-paper edges, paper fibre, rough paper and slight screenprint misregistration. A plain, lively palette such as powder blue, off-white, plant green, coral, warm yellow and ochre; the symbol may sit centred, off-centre or partly cropped, and a short word reads like a note beside a hand stamp in a small hand-printed type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-306 or asks for a tiny paper-cut folk silhouette, folk-print mark or minimal folk emblem from a photo."
 ---
 
 # XXD Panel 306

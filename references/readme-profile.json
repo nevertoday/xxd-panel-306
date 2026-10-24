@@ -1,0 +1,84 @@
+{
+  "skill_description": "XXD Panel 306｜Folk Silhouette: keeps the photo and leaves one very small folk symbol on a vast empty page — a paper-cut silhouette of the subject in large flat colours, a few internal cut lines and simple layered shapes, slightly naive and asymmetric, with cut-paper edges, paper fibre, rough paper and slight screenprint misregistration. A plain, lively palette such as powder blue, off-white, plant green, coral, warm yellow and ochre; the symbol may sit centred, off-centre or partly cropped, and a short word reads like a note beside a hand stamp in a small hand-printed type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-306 or asks for a tiny paper-cut folk silhouette, folk-print mark or minimal folk emblem from a photo.",
+  "short_description": "民艺剪影：把照片主体剪成巨大留白里一个很小、带纸边和套印误差的民艺剪影",
+  "zh-CN": {
+    "name": "民艺剪影",
+    "tagline": "保留原照片，在大片空白的纸面上只留下一个很小的民艺剪影。",
+    "look": "照片保持原样，设计部分把主体剪成一个剪纸般的剪影：大面积纯色，少量内部刻线和简单的层叠，形状略稚拙、不完全对称，像被长期保存的民间图案。剪纸边缘、纸张纤维、粗糙纸感和轻微套印偏差都留着。剪影很小，可以居中、偏心或被裁掉一角，四周的空白远大于图形。颜色朴素有生气，如粉蓝、米白、植物绿、珊瑚红、暖黄、赭石；文字只有一小段，像手工印章旁边的注记。",
+    "traits": ["剪纸拼贴", "平面色块", "民艺印刷", "小尺度图腾", "巨大留白"],
+    "good": [
+      "一眼能凭剪影认出的主体：一只鹿、一座塔楼、一只水壶、一个提篮子的人",
+      "有文化或地方联想的物件：灯笼、风筝、陶罐、老房子的屋檐",
+      "想要安静、很空的版面，比如书签、明信片、展览小卡"
+    ],
+    "poor": [
+      "必须在设计里看到整个场景的照片：婚礼全景、市场人群、整片风景",
+      "主体靠细节或表情才能认出的照片：两张相似的面孔、某款手表",
+      "想要画面满、图形大，或光滑矢量、立体、商业卡通效果的需求"
+    ]
+  },
+  "en": {
+    "name": "Folk Silhouette",
+    "tagline": "Keeps your photo and leaves only one very small folk silhouette on a wide empty page.",
+    "look": "The photo stays as it is. The design cuts the subject into a paper-cut silhouette: large flat colours, a few inner cut lines and simple layering, slightly naive and not quite symmetrical, like a folk pattern kept for years. Cut edges, paper fibre, rough paper and slight print misregistration all stay visible. The silhouette is small and may sit centred, off-centre or with one corner cropped, with far more empty space than image. Colours are plain but alive, such as powder blue, off-white, plant green, coral, warm yellow and ochre; text is a single short line, like a note written beside a hand stamp.",
+    "traits": ["Cut-paper collage", "Flat colour shapes", "Folk print", "Tiny totem", "Vast whitespace"],
+    "good": [
+      "Subjects you recognise from their silhouette alone: a deer, a tower, a kettle, someone carrying a basket",
+      "Objects with cultural or local associations: a lantern, a kite, a clay pot, the eaves of an old house",
+      "Uses that want a quiet, very empty layout: bookmarks, postcards, small exhibition cards"
+    ],
+    "poor": [
+      "Photos whose whole scene must appear in the design: a wedding panorama, a market crowd, a full landscape",
+      "Subjects recognised only by detail or expression: two similar faces, a particular watch",
+      "Wanting a full page, a large graphic, or glossy vector, 3D or commercial cartoon results"
+    ]
+  },
+  "ja": {
+    "name": "民藝シルエット",
+    "tagline": "写真はそのままに、広い余白の紙面に小さな民藝のシルエットをひとつだけ残します。",
+    "look": "写真はそのまま残し、デザイン側は主役を切り絵のようなシルエットにします。大きな単色の面に、少しの内側の切り線と簡単な重なりを加え、形はやや素朴で左右も揃いきらず、長く大切にされてきた民間の文様のようです。切り口、紙の繊維、ざらついた紙肌、わずかな版ずれもそのまま残ります。シルエットは小さく、中央でも端でも、角が切れていてもよく、余白のほうが図よりずっと広くとられます。色は素朴でも生気があり、パウダーブルー、生成り、植物の緑、コーラル、暖かい黄、黄土などです。文字は短い一行だけで、手押しの印の横に添えた書き付けのようです。",
+    "traits": ["切り絵コラージュ", "平らな色面", "民藝の版画", "小さなトーテム", "広大な余白"],
+    "good": [
+      "シルエットだけで見分けられる主役：鹿、塔、やかん、かごを提げた人",
+      "文化や土地を感じさせる物：提灯、凧、土の壺、古い家の軒",
+      "しおり、ポストカード、展示の小さなカードなど、静かで余白の多い紙面にしたい用途"
+    ],
+    "poor": [
+      "場面全体をデザインに残したい写真：結婚式の全景、市場の人混み、一面の風景",
+      "細部や表情でしか見分けられない主役：よく似た二人の顔、特定の腕時計",
+      "画面いっぱいの大きな図、なめらかなベクター、立体、商業的なキャラクターを求める場合"
+    ]
+  },
+  "ko": {
+    "name": "민예 실루엣",
+    "tagline": "원래 사진은 그대로 두고, 넓게 빈 종이 위에 아주 작은 민예 실루엣 하나만 남깁니다.",
+    "look": "사진은 그대로 두고, 디자인 쪽은 주인공을 종이 오림 같은 실루엣으로 만듭니다. 넓은 단색 면에 안쪽 칼선 몇 줄과 단순한 겹침을 더하고, 모양은 조금 소박하며 좌우도 완전히 맞지 않아 오래 간직해 온 민간 문양처럼 보입니다. 오린 가장자리, 종이 섬유, 거친 종이 결, 살짝 어긋난 인쇄가 그대로 남습니다. 실루엣은 작고 가운데에 두거나 한쪽으로 비키거나 모서리가 잘려도 되며, 빈 공간이 그림보다 훨씬 넓습니다. 색은 소박하지만 생기 있게 파우더 블루, 미색, 식물 초록, 코랄, 따뜻한 노랑, 황토를 씁니다. 글자는 짧은 한 줄로, 손도장 옆에 적은 메모 같습니다.",
+    "traits": ["종이 오림 콜라주", "평면 색면", "민예 판화", "작은 토템", "거대한 여백"],
+    "good": [
+      "실루엣만으로 알아볼 수 있는 주인공: 사슴, 탑, 주전자, 바구니를 든 사람",
+      "문화나 지역이 떠오르는 물건: 등롱, 연, 옹기, 옛집의 처마",
+      "책갈피, 엽서, 전시용 작은 카드처럼 조용하고 여백이 많은 지면"
+    ],
+    "poor": [
+      "장면 전체가 디자인에 들어가야 하는 사진: 결혼식 전경, 시장 인파, 탁 트인 풍경",
+      "세부나 표정으로만 구별되는 주인공: 닮은 두 얼굴, 특정 손목시계",
+      "화면을 가득 채운 큰 그림, 매끈한 벡터, 입체, 상업 캐릭터를 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "صورة ظلية شعبية",
+    "tagline": "يحتفظ بصورتك ولا يترك على صفحة فارغة واسعة إلا صورة ظلية شعبية صغيرة جداً.",
+    "look": "تبقى الصورة كما هي، ويقصّ التصميم العنصر في صورة ظلية تشبه قصاصات الورق: مساحات لونية مسطحة واسعة، وبضعة خطوط قطع داخلية وطبقات بسيطة، بشكل فيه سذاجة وتناظر غير تام، كنقش شعبي محفوظ منذ سنين. تبقى حواف القص وألياف الورق وخشونته وانزياح الطباعة الطفيف ظاهرة. الصورة الظلية صغيرة، قد تكون في الوسط أو جانباً أو مقطوعة الزاوية، والفراغ حولها أكبر بكثير منها. الألوان بسيطة لكنها حيّة، مثل الأزرق الباهت والأبيض المائل للصفرة والأخضر النباتي والمرجاني والأصفر الدافئ والمغرة، والنص سطر قصير واحد يشبه ملاحظة بجانب ختم يدوي.",
+    "traits": ["كولاج ورق مقصوص", "مساحات لونية مسطحة", "طباعة شعبية", "طوطم صغير", "فراغ شاسع"],
+    "good": [
+      "عناصر تُعرف من ظلها وحده: غزال، برج، إبريق، شخص يحمل سلة",
+      "أشياء توحي بثقافة أو مكان: فانوس، طائرة ورقية، جرّة فخار، طنف بيت قديم",
+      "استعمالات تحتاج إلى صفحة هادئة شبه فارغة: فواصل الكتب، البطاقات البريدية، بطاقات المعارض الصغيرة"
+    ],
+    "poor": [
+      "صور يجب أن يظهر مشهدها كاملاً في التصميم: لقطة عرس واسعة، زحام سوق، منظر طبيعي كامل",
+      "عناصر لا تُعرف إلا بالتفاصيل أو التعابير: وجهان متشابهان، ساعة يد بعينها",
+      "الرغبة في صفحة ممتلئة ورسم كبير، أو رسم متجهي لامع أو مجسّم أو كرتون تجاري"
+    ]
+  }
+}
