@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 306｜Folk Silhouette: keeps the photo and leaves one very small folk symbol on a vast empty page — a paper-cut silhouette of the subject in large flat colours, a few internal cut lines and simple layered shapes, slightly naive and asymmetric, with cut-paper edges, paper fibre, rough paper and slight screenprint misregistration. A plain, lively palette such as powder blue, off-white, plant green, coral, warm yellow and ochre; the symbol may sit centred, off-centre or partly cropped, and a short word reads like a note beside a hand stamp in a small hand-printed type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-306 or asks for a tiny paper-cut folk silhouette, folk-print mark or minimal folk emblem from a photo.",
-  "short_description": "民艺剪影：把照片主体剪成巨大留白里一个很小、带纸边和套印误差的民艺剪影",
+  "short_description": "白线彩块·丝网套印·工坊围裙：把照片主体剪成巨大留白里一个很小、带纸边和套印误差的民艺剪影",
   "zh-CN": {
-    "name": "民艺剪影",
+    "name": "白线彩块·丝网套印·工坊围裙",
+    "old_name": "民艺剪影",
+    "open": "轰鸣的电锯和满桌蔬菜，到了下半幅全变成粗纸上的漏白平涂。",
+    "points": [
+      {
+        "title": "电锯切树还配了小草",
+        "text": "工人锯木头那张，电锯正往树干里切，木屑变成了几片尖纸块。偏偏脚边长出两丛绿草。硬核的干活场面凑上小草，凶猛劲就散了，倒像在过家家。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "字和地球仪接上了话",
+        "text": "地球仪那张，左边写着「把世界放进更大的眼光里。」原图裁掉了球底和底座，成品又把底座补齐，还添了星星。字说要放大眼界，画就真退远装下了整个球，两边算是接上话了。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "做取舍时放弃明暗渐变，用纯色块和少量白线交代细节。色块里留点漏白，才有丝网套印的手工感，画太满印痕就被盖死了。",
+    "trick_prompt": "米黄纤维纸底，主体化为稚拙剪影，取原图有限色平涂，以色块和少量白线交代细节；保留丝网漏白与轻微套印偏差，四周留白配小字。",
+    "when": "带烟火气的器物或干活照片：木砧板、泡菜罐、牛仔外套。",
     "tagline": "保留原照片，在大片空白的纸面上只留下一个很小的民艺剪影。",
     "look": "照片保持原样，设计部分把主体剪成一个剪纸般的剪影：大面积纯色，少量内部刻线和简单的层叠，形状略稚拙、不完全对称，像被长期保存的民间图案。剪纸边缘、纸张纤维、粗糙纸感和轻微套印偏差都留着。剪影很小，可以居中、偏心或被裁掉一角，四周的空白远大于图形。颜色朴素有生气，如粉蓝、米白、植物绿、珊瑚红、暖黄、赭石；文字只有一小段，像手工印章旁边的注记。",
     "traits": ["剪纸拼贴", "平面色块", "民艺印刷", "小尺度图腾", "巨大留白"],

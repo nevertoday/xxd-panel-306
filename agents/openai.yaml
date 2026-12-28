@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 306"
-  short_description: "民艺剪影：把照片主体剪成巨大留白里一个很小、带纸边和套印误差的民艺剪影"
+  short_description: "白线彩块·丝网套印·工坊围裙：把照片主体剪成巨大留白里一个很小、带纸边和套印误差的民艺剪影"
   default_prompt: "Use $xxd-panel-306 to turn my photo into Folk Silhouette artwork."
