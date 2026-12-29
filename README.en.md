@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 306｜Folk Silhouette
+# XXD Panel 306｜White-Line Blocks · Screenprint Overprint · Workshop Apron
 
 **Keeps your photo and leaves only one very small folk silhouette on a wide empty page.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A roaring chainsaw and a table crowded with vegetables turn, in the lower half, into flat fills with rough white gaps on coarse paper.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-01.png" alt="A chainsaw cut, with a little grass"><br><strong>A chainsaw cut, with a little grass</strong><br>In the woodcutting image, the chainsaw bites into a tree trunk, and the wood chips become a few pointed paper shapes. Two clumps of green grass have popped up by the worker's feet. Put those little tufts beside a tough work scene and the ferocity fades; the whole thing starts to look like a game of make-believe.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="The words and the globe answer each other"><br><strong>The words and the globe answer each other</strong><br>In the globe image, the left side reads “把世界放进更大的眼光里。” (Put the world in a broader perspective). The original photo crops out the globe's lower half and base; the finished image restores the base and adds stars. The words call for a wider view, and the image steps back until the whole globe fits.</td>
+  </tr>
+</table>
+
+**Steal this trick:** When simplifying, drop light-to-dark gradients and use solid colour blocks with a few white lines for detail. Leave a little unprinted white inside the blocks to give them the handmade feel of a screenprint overprint; fill them too completely and the print marks disappear.
+
+Copy this line:
+
+> Beige-yellow fibrous paper background, subject reduced to a naïve silhouette, use flat fills in a limited palette drawn from the original photo, with colour blocks and a few white lines for detail; keep the unprinted gaps and slight misregistration of a screenprint overprint, leave white space around the edges and add small text.
+
+**When to use it:** For everyday objects with a lived-in feel, or photos of people at work: a wooden chopping board, a jar of pickles, a denim jacket.
+
+**Formerly:** Folk Silhouette<br>**Keywords:** Cut-paper collage · Flat colour shapes · Folk print · Tiny totem · Vast whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 306 prompt.
 
-- **What it looks like:** The photo stays as it is. The design cuts the subject into a paper-cut silhouette: large flat colours, a few inner cut lines and simple layering, slightly naive and not quite symmetrical, like a folk pattern kept for years. Cut edges, paper fibre, rough paper and slight print misregistration all stay visible. The silhouette is small and may sit centred, off-centre or with one corner cropped, with far more empty space than image. Colours are plain but alive, such as powder blue, off-white, plant green, coral, warm yellow and ochre; text is a single short line, like a note written beside a hand stamp.
-- **Keywords:** Cut-paper collage · Flat colour shapes · Folk print · Tiny totem · Vast whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

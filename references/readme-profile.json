@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 306｜Folk Silhouette: keeps the photo and leaves one very small folk symbol on a vast empty page — a paper-cut silhouette of the subject in large flat colours, a few internal cut lines and simple layered shapes, slightly naive and asymmetric, with cut-paper edges, paper fibre, rough paper and slight screenprint misregistration. A plain, lively palette such as powder blue, off-white, plant green, coral, warm yellow and ochre; the symbol may sit centred, off-centre or partly cropped, and a short word reads like a note beside a hand stamp in a small hand-printed type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-306 or asks for a tiny paper-cut folk silhouette, folk-print mark or minimal folk emblem from a photo.",
+  "skill_description": "XXD Panel 306｜White-Line Blocks · Screenprint Overprint · Workshop Apron: keeps the photo and leaves one very small folk symbol on a vast empty page — a paper-cut silhouette of the subject in large flat colours, a few internal cut lines and simple layered shapes, slightly naive and asymmetric, with cut-paper edges, paper fibre, rough paper and slight screenprint misregistration. A plain, lively palette such as powder blue, off-white, plant green, coral, warm yellow and ochre; the symbol may sit centred, off-centre or partly cropped, and a short word reads like a note beside a hand stamp in a small hand-printed type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-306 or asks for a tiny paper-cut folk silhouette, folk-print mark or minimal folk emblem from a photo. Formerly Folk Silhouette.",
   "short_description": "白线彩块·丝网套印·工坊围裙：把照片主体剪成巨大留白里一个很小、带纸边和套印误差的民艺剪影",
   "zh-CN": {
     "name": "白线彩块·丝网套印·工坊围裙",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Folk Silhouette",
+    "name": "White-Line Blocks · Screenprint Overprint · Workshop Apron",
+    "old_name": "Folk Silhouette",
+    "open": "A roaring chainsaw and a table crowded with vegetables turn, in the lower half, into flat fills with rough white gaps on coarse paper.",
+    "points": [
+      {
+        "title": "A chainsaw cut, with a little grass",
+        "text": "In the woodcutting image, the chainsaw bites into a tree trunk, and the wood chips become a few pointed paper shapes. Two clumps of green grass have popped up by the worker's feet. Put those little tufts beside a tough work scene and the ferocity fades; the whole thing starts to look like a game of make-believe.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "The words and the globe answer each other",
+        "text": "In the globe image, the left side reads “把世界放进更大的眼光里。” (Put the world in a broader perspective). The original photo crops out the globe's lower half and base; the finished image restores the base and adds stars. The words call for a wider view, and the image steps back until the whole globe fits.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "When simplifying, drop light-to-dark gradients and use solid colour blocks with a few white lines for detail. Leave a little unprinted white inside the blocks to give them the handmade feel of a screenprint overprint; fill them too completely and the print marks disappear.",
+    "trick_prompt": "Beige-yellow fibrous paper background, subject reduced to a naïve silhouette, use flat fills in a limited palette drawn from the original photo, with colour blocks and a few white lines for detail; keep the unprinted gaps and slight misregistration of a screenprint overprint, leave white space around the edges and add small text.",
+    "when": "For everyday objects with a lived-in feel, or photos of people at work: a wooden chopping board, a jar of pickles, a denim jacket.",
     "tagline": "Keeps your photo and leaves only one very small folk silhouette on a wide empty page.",
     "look": "The photo stays as it is. The design cuts the subject into a paper-cut silhouette: large flat colours, a few inner cut lines and simple layering, slightly naive and not quite symmetrical, like a folk pattern kept for years. Cut edges, paper fibre, rough paper and slight print misregistration all stay visible. The silhouette is small and may sit centred, off-centre or with one corner cropped, with far more empty space than image. Colours are plain but alive, such as powder blue, off-white, plant green, coral, warm yellow and ochre; text is a single short line, like a note written beside a hand stamp.",
     "traits": ["Cut-paper collage", "Flat colour shapes", "Folk print", "Tiny totem", "Vast whitespace"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "民藝シルエット",
-    "tagline": "写真はそのままに、広い余白の紙面に小さな民藝のシルエットをひとつだけ残します。",
+    "name": "白線と色面・シルクスクリーンの重ね刷り・作業用エプロン",
+    "old_name": "民藝シルエット",
+    "open": "轟音を立てるチェーンソーと、テーブルいっぱいの野菜。下半分では、どちらもざらついた紙に白を残したベタ塗りに一変しています。",
+    "points": [
+      {
+        "title": "木を切るチェーンソーに草も添えて",
+        "text": "木を切る場面の絵では、チェーンソーが幹に食い込み、木くずが尖った紙片のように飛び散っています。その足元には緑の草が2株。いかにも力仕事という場面に草が加わると、荒々しさがふっとほどけて、ままごとのように見えてきます。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "文字と地球儀が会話する",
+        "text": "地球儀の絵では、左に「把世界放进更大的眼光里。」（世界をもっと広い視野の中に）とあります。元の写真では球の下部と台座が切れていましたが、完成した絵では台座が描き足され、星も加わっています。視野を広げようという言葉に合わせて、地球儀が画面の中で少し遠くに置かれ、球全体が収まっています。言葉と絵が呼応しています。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "取捨選択するときは明暗のグラデーションをやめ、ベタ塗りの色面と少しの白線で細部を伝えます。色面に白く抜けた部分を少し残すと、シルクスクリーンの重ね刷りらしい手仕事感が出ます。塗りつぶしすぎると、印刷のかすれが隠れてしまいます。",
+    "trick_prompt": "黄みがかったベージュの繊維紙を背景に、主役を素朴なシルエットにする、元の写真にある限られた色数でベタ塗り、色面と少しの白線で細部を表現、シルクスクリーンの重ね刷りによるインク抜けとわずかなズレを残す、四辺に余白、小さな文字。",
+    "when": "暮らしの気配がある道具や作業中の写真に。木のまな板、漬物の瓶、デニムジャケットなど。",
+    "tagline": "元の写真を残し、広い余白の紙面に民芸のシルエットをひとつだけ小さく置きます。",
     "look": "写真はそのまま残し、デザイン側は主役を切り絵のようなシルエットにします。大きな単色の面に、少しの内側の切り線と簡単な重なりを加え、形はやや素朴で左右も揃いきらず、長く大切にされてきた民間の文様のようです。切り口、紙の繊維、ざらついた紙肌、わずかな版ずれもそのまま残ります。シルエットは小さく、中央でも端でも、角が切れていてもよく、余白のほうが図よりずっと広くとられます。色は素朴でも生気があり、パウダーブルー、生成り、植物の緑、コーラル、暖かい黄、黄土などです。文字は短い一行だけで、手押しの印の横に添えた書き付けのようです。",
-    "traits": ["切り絵コラージュ", "平らな色面", "民藝の版画", "小さなトーテム", "広大な余白"],
+    "traits": ["切り紙コラージュ", "平面的な色面", "民芸印刷", "小さなトーテム", "大きな余白"],
     "good": [
       "シルエットだけで見分けられる主役：鹿、塔、やかん、かごを提げた人",
       "文化や土地を感じさせる物：提灯、凧、土の壺、古い家の軒",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "민예 실루엣",
-    "tagline": "원래 사진은 그대로 두고, 넓게 빈 종이 위에 아주 작은 민예 실루엣 하나만 남깁니다.",
+    "name": "흰 선과 색면 · 실크스크린 오버프린트 · 작업용 앞치마",
+    "old_name": "민예 실루엣",
+    "open": "굉음을 내는 전기톱과 채소가 가득한 식탁이 아래쪽 절반에서는 거친 종이 위 흰 틈을 남긴 평면 채색으로 바뀌어요.",
+    "points": [
+      {
+        "title": "전기톱 곁에 돋은 작은 풀",
+        "text": "나무를 자르는 작업자 그림에서는 전기톱이 나무줄기를 파고들고, 톱밥은 뾰족한 종이 조각 몇 개처럼 보여요. 그런데 발치에는 초록 풀 두 무더기가 돋아 있어요. 거친 작업 장면에 풀이 더해지니 사나운 기운이 풀리고, 마치 소꿉놀이 장면처럼 보여요.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "글자와 지구본이 말을 주고받아요",
+        "text": "지구본 그림 왼쪽에는 '把世界放进更大的眼光里。'(세상을 더 넓은 시야 안에)라고 적혀 있어요. 원본 사진에서는 지구본의 아래쪽과 받침대가 잘렸지만, 완성된 그림에는 받침대가 다시 생기고 별도 더해졌어요. 글자는 세계를 더 넓은 시야 안에 담으라고 하고, 그림은 한발 물러서 지구본 전체를 담아내니, 글자와 그림이 서로 말을 주고받아요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "무엇을 남길지 정할 때 명암의 그라데이션은 빼고, 단색 면과 흰 선 몇 개로 세부를 보여줘요. 색면에 흰 틈을 조금 남겨야 실크스크린 오버프린트의 손맛이 살아나요. 너무 꽉 채우면 인쇄 자국이 덮여 사라져요.",
+    "trick_prompt": "미황색 섬유질 종이 바탕, 주인공을 서툰 실루엣으로 단순화, 원본 사진에서 뽑은 제한된 색으로 평면 채색, 색면과 흰 선 몇 개로 세부 표현; 실크스크린의 잉크 빠짐과 약간의 판 어긋남을 남기고, 가장자리에 여백과 작은 글자",
+    "when": "생활감 있는 물건이나 일하는 사진: 나무 도마, 절임 유리병, 청재킷.",
+    "tagline": "원본 사진은 그대로 두고, 넓게 비워 둔 종이 위에 아주 작은 민예 실루엣 하나만 남겨요.",
     "look": "사진은 그대로 두고, 디자인 쪽은 주인공을 종이 오림 같은 실루엣으로 만듭니다. 넓은 단색 면에 안쪽 칼선 몇 줄과 단순한 겹침을 더하고, 모양은 조금 소박하며 좌우도 완전히 맞지 않아 오래 간직해 온 민간 문양처럼 보입니다. 오린 가장자리, 종이 섬유, 거친 종이 결, 살짝 어긋난 인쇄가 그대로 남습니다. 실루엣은 작고 가운데에 두거나 한쪽으로 비키거나 모서리가 잘려도 되며, 빈 공간이 그림보다 훨씬 넓습니다. 색은 소박하지만 생기 있게 파우더 블루, 미색, 식물 초록, 코랄, 따뜻한 노랑, 황토를 씁니다. 글자는 짧은 한 줄로, 손도장 옆에 적은 메모 같습니다.",
-    "traits": ["종이 오림 콜라주", "평면 색면", "민예 판화", "작은 토템", "거대한 여백"],
+    "traits": ["종이 오리기 콜라주", "평면 색채", "민예 인쇄", "작은 토템", "넓은 여백"],
     "good": [
       "실루엣만으로 알아볼 수 있는 주인공: 사슴, 탑, 주전자, 바구니를 든 사람",
       "문화나 지역이 떠오르는 물건: 등롱, 연, 옹기, 옛집의 처마",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "صورة ظلية شعبية",
-    "tagline": "يحتفظ بصورتك ولا يترك على صفحة فارغة واسعة إلا صورة ظلية شعبية صغيرة جداً.",
+    "name": "مساحات لونية بخطوط بيضاء · طباعة حريرية متراكبة · مئزر عمل",
+    "old_name": "صورة ظلية شعبية",
+    "open": "منشار كهربائي يزمجر وخضروات تملأ الطاولة، ثم يتحول كل ذلك في النصف السفلي إلى مساحات مسطحة تكشف بياض الورق الخشن.",
+    "points": [
+      {
+        "title": "منشار يقطع شجرة وبجواره عشب",
+        "text": "في صورة نشر الخشب، يقطع المنشار الكهربائي الجذع، وتتحول نشارة الخشب إلى بضع قطع ورقية مدببة. وتنبت بجوار قدمي العامل خصلتان من العشب الأخضر. يخفف العشب من حدة مشهد العمل القاسي، فيبدو الأمر كأنه لعبة أطفال.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "الكلمات والكرة الأرضية تتحاوران",
+        "text": "في صورة الكرة الأرضية، تظهر على اليسار عبارة «把世界放进更大的眼光里。» (ضع العالم في أفق أوسع). قُصّ أسفل الكرة وقاعدتها من الصورة الأصلية، ثم أعاد العمل الفني رسم القاعدة كاملة وأضاف نجوماً. تدعو العبارة إلى توسيع الأفق، فيبدو الرسم كأنه يتراجع ليضم الكرة كلها؛ وهكذا يتحاور الطرفان.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "عند الاختيار، تخلَّ عن التدرجات بين الضوء والظل، واستخدم مساحات لونية صافية وخطوطاً بيضاء قليلة لإظهار التفاصيل. اترك بعض البياض يتخلل المساحات اللونية لتحافظ على أثر الطباعة اليدوية بالشاشة الحريرية؛ فإذا امتلأ الرسم تماماً، اختفت آثار الطباعة.",
+    "trick_prompt": "خلفية من ورق ليفي أصفر مائل إلى البيج؛ حوّل العنصر الرئيسي إلى صورة ظلية مرسومة ببساطة طفولية، واستخدم ألواناً محدودة من الصورة الأصلية في تلوين مسطح، مع مساحات لونية وخطوط بيضاء قليلة لإظهار التفاصيل؛ اترك بياضاً ناتجاً عن الطباعة بالشاشة الحريرية وانزياحاً طفيفاً بين الطبقات، واترك هوامش فارغة حول الرسم مع كلمات صغيرة.",
+    "when": "لصور الأدوات والأشياء التي تحمل طابع الحياة اليومية أو العمل: لوح تقطيع خشبي، ومرطبان مخلل، وسترة جينز.",
+    "tagline": "يحافظ على الصورة الأصلية، ولا يترك على صفحة واسعة بيضاء سوى صورة ظلية صغيرة بطابع الفن الشعبي.",
     "look": "تبقى الصورة كما هي، ويقصّ التصميم العنصر في صورة ظلية تشبه قصاصات الورق: مساحات لونية مسطحة واسعة، وبضعة خطوط قطع داخلية وطبقات بسيطة، بشكل فيه سذاجة وتناظر غير تام، كنقش شعبي محفوظ منذ سنين. تبقى حواف القص وألياف الورق وخشونته وانزياح الطباعة الطفيف ظاهرة. الصورة الظلية صغيرة، قد تكون في الوسط أو جانباً أو مقطوعة الزاوية، والفراغ حولها أكبر بكثير منها. الألوان بسيطة لكنها حيّة، مثل الأزرق الباهت والأبيض المائل للصفرة والأخضر النباتي والمرجاني والأصفر الدافئ والمغرة، والنص سطر قصير واحد يشبه ملاحظة بجانب ختم يدوي.",
-    "traits": ["كولاج ورق مقصوص", "مساحات لونية مسطحة", "طباعة شعبية", "طوطم صغير", "فراغ شاسع"],
+    "traits": ["كولاج الورق المقصوص", "مساحات لونية مسطحة", "طباعة بطابع الفن الشعبي", "طوطم صغير الحجم", "بياض شاسع"],
     "good": [
       "عناصر تُعرف من ظلها وحده: غزال، برج، إبريق، شخص يحمل سلة",
       "أشياء توحي بثقافة أو مكان: فانوس، طائرة ورقية، جرّة فخار، طنف بيت قديم",
